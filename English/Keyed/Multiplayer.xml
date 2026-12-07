@@ -261,6 +261,9 @@
   <MpPlayingRimWorld>Playing RimWorld</MpPlayingRimWorld>
   <MpNotInMultiplayer>Not in multiplayer</MpNotInMultiplayer>
 
+  <!-- Server browser notice on ARM processors -->
+  <MpMacCompatibility>Multiplayer does not fully support ARM processors (such as Apple Silicon Macs) yet. You can get errors or desyncs. The risk is higher when you play with people whose computers do not use ARM processors.</MpMacCompatibility>
+
   <!-- Save list -->
   <MpMultiplayerSaves>Multiplayer</MpMultiplayerSaves>
   <MpSingleplayerSaves>Singleplayer</MpSingleplayerSaves>
